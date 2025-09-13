@@ -1,0 +1,302 @@
+[
+  {
+    "user_id": "cca455c2-04e0-4068-b3b7-418cec30cb08",
+    "timestamp": "2025-08-26T20:09:37.576006",
+    "params": {
+      "top_k": 5,
+      "use_mmr": false,
+      "search_type": "similarity",
+      "score_threshold": 0.0,
+      "use_reranker": false,
+      "reranker_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "reranker_top_n": null,
+      "use_sub_queries": false,
+      "sub_queries_value": null,
+      "selected_files": null,
+      "rag_qa_model": "llama3.1:8b",
+      "rag_eval_model": "llama3-70b-8192",
+      "rag_temperature": 0.0,
+      "query": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?"
+    },
+    "scores": {
+      "context_precision": 0.19999999998,
+      "faithfulness": 0.2,
+      "answer_relevancy": 0.9129760768233431
+    },
+    "eval_df": [
+      {
+        "user_input": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?",
+        "response": "Based on the provided context, I'll answer your question about the main categories of model tuning in the Learn From Model (LFM) paradigm.\n\nThe main categories of model tuning in the LFM paradigm are not explicitly listed in the context, but we can infer from [4] that the study of LFM techniques can be broadly categorized into five major areas: **model tuning**, **model distillation**, **model reuse**, **model adaptation**, and **model editing**.\n\nHowever, since model tuning is specifically mentioned as one of these categories, I will focus on it. According to [5], the main goal of model tuning in LFM is to design the parameters of the FM (Feature Model) for migration to downstream tasks.\n\nIn terms of computational cost, overfitting risk, and practical applications, model tuning in LFM can be differentiated from other categories as follows:\n\n* **Computational Cost**: Model tuning in LFM typically requires less computational resources compared to retraining a model based on data [5].\n* **Overfitting Risk**: Since model tuning in LFM involves adjusting the parameters of an existing model rather than training a new one, it may have a lower risk of overfitting [5].\n* **Practical Applications**: Model tuning in LFM is particularly useful for downstream tasks where the goal is to adapt an existing model to a new task or dataset without requiring significant retraining [5].\n\nReferences:\n\n[4] \n[5]",
+        "retrieved_contexts": [
+          "In the future, we believe that the model tuning based on LFM\nparadigm can be studied in the following directions:\n• Loss function design New forms of model fine-tuning",
+          "these methods is that the feedback given by the model is needed\nfor parameter adjustment, and the model optimization is realized\nthrough LFM. Compared with the LFD paradigm that trains the",
+          "the LFM paradigm in section 5, and introduced the model editing\nin sections 6 The future direction of LFM is discussed in Section 7.\nFinally, the thesis is summarized in Section 8.2 M ODEL TUNING",
+          "tasks. The study of LFM techniques can be broadly categorized into five major areas: model tuning, model distillation, model reuse,",
+          "As one of the paradigms of LFM, the main goal of model\ntuning is to design the parameters of the FM for migration to\ndownstream tasks. Compared with retraining model based on data"
+        ],
+        "reference": "Model tuning in the LFM paradigm can be divided into weight tuning (full fine-tuning), adapter tuning, prompt tuning, instruction tuning, and database augmentation. Fine-tuning adjusts all parameters of a foundation model, offering high adaptability but incurring heavy computational costs and risks of overfitting or catastrophic forgetting. Adapter tuning inserts lightweight trainable modules into the model, reducing resource demands and preserving stability while supporting cross-task reuse. Prompt and instruction tuning shift optimization from parameters to inputs, enabling black-box or white-box adaptation with lower costs but potentially limited robustness. Database augmentation complements these by integrating external knowledge sources, improving accuracy in real-world, domain-specific tasks without modifying internal weights. Together, these methods balance efficiency, flexibility, and applicability in different LFM scenarios."
+      }
+    ]
+  },
+  {
+    "user_id": "cca455c2-04e0-4068-b3b7-418cec30cb08",
+    "timestamp": "2025-08-26T20:10:43.727455",
+    "params": {
+      "top_k": 5,
+      "use_mmr": false,
+      "search_type": "similarity",
+      "score_threshold": 0.0,
+      "use_reranker": false,
+      "reranker_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "reranker_top_n": null,
+      "use_sub_queries": true,
+      "sub_queries_value": 2,
+      "selected_files": null,
+      "rag_qa_model": "llama3.1:8b",
+      "rag_eval_model": "Meta-Llama-3.3-70B-Instruct",
+      "rag_temperature": 0.0,
+      "query": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?"
+    },
+    "scores": {
+      "context_precision": 0.0,
+      "faithfulness": 0.2727272727272727,
+      "answer_relevancy": 0.9792644466370733
+    },
+    "eval_df": [
+      {
+        "user_input": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?",
+        "response": "Based on the provided context, I'll answer your question about the main categories of model tuning in the Learn From Model (LFM) paradigm.\n\nThe main categories of model tuning in the LFM paradigm are not explicitly listed in the context, but we can infer from [4] that the study of LFM techniques can be broadly categorized into five major areas: **model tuning**, **model distillation**, **model reuse**, **model adaptation**, and **model editing**.\n\nHowever, since model tuning is specifically mentioned as one of these categories, I will focus on it. According to [5], the main goal of model tuning in LFM is to design the parameters of the FM (Fine-tuning Model) for migration to downstream tasks.\n\nIn terms of computational cost, overfitting risk, and practical applications, model tuning in LFM can be differentiated from other categories as follows:\n\n* **Computational Cost**: Model tuning in LFM typically requires less computational resources compared to retraining a model based on data (as mentioned in [5]), but more than model reuse or distillation.\n* **Overfitting Risk**: Model tuning in LFM aims to adapt the pre-trained model to downstream tasks, which can lead to overfitting if not properly regularized. However, this risk is mitigated by using techniques like early stopping and regularization (not explicitly mentioned in the context but a common practice in model tuning).\n* **Practical Applications**: Model tuning in LFM has various practical applications, such as adapting pre-trained models for specific downstream tasks, improving model performance on new datasets, and reducing the need for extensive retraining.\n\nReferences:\n\n[4] \n[5]",
+        "retrieved_contexts": [
+          "In the future, we believe that the model tuning based on LFM\nparadigm can be studied in the following directions:\n• Loss function design New forms of model fine-tuning",
+          "these methods is that the feedback given by the model is needed\nfor parameter adjustment, and the model optimization is realized\nthrough LFM. Compared with the LFD paradigm that trains the",
+          "the LFM paradigm in section 5, and introduced the model editing\nin sections 6 The future direction of LFM is discussed in Section 7.\nFinally, the thesis is summarized in Section 8.2 M ODEL TUNING",
+          "tasks. The study of LFM techniques can be broadly categorized into five major areas: model tuning, model distillation, model reuse,",
+          "As one of the paradigms of LFM, the main goal of model\ntuning is to design the parameters of the FM for migration to\ndownstream tasks. Compared with retraining model based on data"
+        ],
+        "reference": "Model tuning in the LFM paradigm can be divided into weight tuning (full fine-tuning), adapter tuning, prompt tuning, instruction tuning, and database augmentation. Fine-tuning adjusts all parameters of a foundation model, offering high adaptability but incurring heavy computational costs and risks of overfitting or catastrophic forgetting. Adapter tuning inserts lightweight trainable modules into the model, reducing resource demands and preserving stability while supporting cross-task reuse. Prompt and instruction tuning shift optimization from parameters to inputs, enabling black-box or white-box adaptation with lower costs but potentially limited robustness. Database augmentation complements these by integrating external knowledge sources, improving accuracy in real-world, domain-specific tasks without modifying internal weights. Together, these methods balance efficiency, flexibility, and applicability in different LFM scenarios."
+      }
+    ]
+  },
+  {
+    "user_id": "cca455c2-04e0-4068-b3b7-418cec30cb08",
+    "timestamp": "2025-08-26T20:12:17.777142",
+    "params": {
+      "top_k": 5,
+      "use_mmr": false,
+      "search_type": "similarity",
+      "score_threshold": 0.0,
+      "use_reranker": true,
+      "reranker_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "reranker_top_n": null,
+      "use_sub_queries": false,
+      "sub_queries_value": null,
+      "selected_files": null,
+      "rag_qa_model": "llama3.1:8b",
+      "rag_eval_model": "llama3-70b-8192",
+      "rag_temperature": 0.0,
+      "query": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?"
+    },
+    "scores": {
+      "context_precision": 0.9999999999,
+      "faithfulness": 0.14285714285714285,
+      "answer_relevancy": 0.9129760768233431
+    },
+    "eval_df": [
+      {
+        "user_input": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?",
+        "response": "Based on the provided context, the main categories of model tuning in the Learn From Model (LFM) paradigm are:\n\n1. **Model Tuning**: This category involves designing the parameters of the FM for migration to downstream tasks, aiming to optimize its performance without retraining from scratch [1].\n2. **Loss Function Design**: A new direction in LFM research, focusing on designing novel loss functions for model fine-tuning [3].\n\nThese categories differ in terms of computational cost and overfitting risk:\n\n* Model Tuning is generally more computationally efficient than retraining a model from scratch but may still incur significant costs [1].\n* Loss Function Design is an emerging area that aims to reduce the need for extensive tuning, potentially minimizing overfitting risks by incorporating new loss functions [3].\n\nIn terms of practical applications, both categories have potential:\n\n* Model Tuning can be applied in various downstream tasks, such as natural language processing or computer vision, where fine-tuning a pre-trained model is necessary [1].\n* Loss Function Design may lead to more efficient and effective model tuning processes, enabling better performance on specific tasks without requiring extensive hyperparameter tuning [3].\n\nReferences:\n\n[1] - Model Tuning\n[2] - Study of LFM techniques (broad categorization)\n[3] - Loss Function Design (new direction in LFM research)",
+        "retrieved_contexts": [
+          "As one of the paradigms of LFM, the main goal of model\ntuning is to design the parameters of the FM for migration to\ndownstream tasks. Compared with retraining model based on data",
+          "tasks. The study of LFM techniques can be broadly categorized into five major areas: model tuning, model distillation, model reuse,",
+          "In the future, we believe that the model tuning based on LFM\nparadigm can be studied in the following directions:\n• Loss function design New forms of model fine-tuning",
+          "the LFM paradigm in section 5, and introduced the model editing\nin sections 6 The future direction of LFM is discussed in Section 7.\nFinally, the thesis is summarized in Section 8.2 M ODEL TUNING",
+          "these methods is that the feedback given by the model is needed\nfor parameter adjustment, and the model optimization is realized\nthrough LFM. Compared with the LFD paradigm that trains the"
+        ],
+        "reference": "Model tuning in the LFM paradigm can be divided into weight tuning (full fine-tuning), adapter tuning, prompt tuning, instruction tuning, and database augmentation. Fine-tuning adjusts all parameters of a foundation model, offering high adaptability but incurring heavy computational costs and risks of overfitting or catastrophic forgetting. Adapter tuning inserts lightweight trainable modules into the model, reducing resource demands and preserving stability while supporting cross-task reuse. Prompt and instruction tuning shift optimization from parameters to inputs, enabling black-box or white-box adaptation with lower costs but potentially limited robustness. Database augmentation complements these by integrating external knowledge sources, improving accuracy in real-world, domain-specific tasks without modifying internal weights. Together, these methods balance efficiency, flexibility, and applicability in different LFM scenarios."
+      }
+    ]
+  },
+  {
+    "user_id": "cca455c2-04e0-4068-b3b7-418cec30cb08",
+    "timestamp": "2025-08-26T20:13:12.128005",
+    "params": {
+      "top_k": 5,
+      "use_mmr": false,
+      "search_type": "similarity",
+      "score_threshold": 0.0,
+      "use_reranker": true,
+      "reranker_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "reranker_top_n": null,
+      "use_sub_queries": true,
+      "sub_queries_value": 2,
+      "selected_files": null,
+      "rag_qa_model": "llama3.1:8b",
+      "rag_eval_model": "Meta-Llama-3.3-70B-Instruct",
+      "rag_temperature": 0.0,
+      "query": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?"
+    },
+    "scores": {
+      "context_precision": 0.0,
+      "faithfulness": 0.25,
+      "answer_relevancy": 0.9690615840813189
+    },
+    "eval_df": [
+      {
+        "user_input": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?",
+        "response": "Based on the provided context, the main categories of model tuning in the Learn From Model (LFM) paradigm are:\n\n1. **Model Tuning**: This category involves designing the parameters of the FM for migration to downstream tasks, aiming to optimize its performance without retraining from scratch [1].\n2. **Loss Function Design**: A new direction in LFM research focuses on designing novel loss functions for model fine-tuning, which is a type of model tuning [3].\n\nThe differences between these categories in terms of computational cost and overfitting risk are not explicitly stated in the provided context. However, it can be inferred that:\n\n* Model Tuning might have lower computational costs compared to retraining from scratch, as it aims to adapt the existing FM to new tasks without significant changes [1].\n* Loss Function Design is a more recent direction in LFM research and its impact on overfitting risk is not explicitly mentioned. However, designing novel loss functions can potentially lead to better generalization and reduced overfitting.\n\nIn terms of practical applications:\n\n* Model Tuning has been explored as a way to adapt FMs for migration to downstream tasks, which can be beneficial in scenarios where retraining from scratch is computationally expensive or impractical [1].\n* Loss Function Design is still an emerging area of research, and its practical applications are yet to be fully explored.\n\nReferences:\n\n[1] - [5]",
+        "retrieved_contexts": [
+          "As one of the paradigms of LFM, the main goal of model\ntuning is to design the parameters of the FM for migration to\ndownstream tasks. Compared with retraining model based on data",
+          "tasks. The study of LFM techniques can be broadly categorized into five major areas: model tuning, model distillation, model reuse,",
+          "In the future, we believe that the model tuning based on LFM\nparadigm can be studied in the following directions:\n• Loss function design New forms of model fine-tuning",
+          "the LFM paradigm in section 5, and introduced the model editing\nin sections 6 The future direction of LFM is discussed in Section 7.\nFinally, the thesis is summarized in Section 8.2 M ODEL TUNING",
+          "these methods is that the feedback given by the model is needed\nfor parameter adjustment, and the model optimization is realized\nthrough LFM. Compared with the LFD paradigm that trains the"
+        ],
+        "reference": "Model tuning in the LFM paradigm can be divided into weight tuning (full fine-tuning), adapter tuning, prompt tuning, instruction tuning, and database augmentation. Fine-tuning adjusts all parameters of a foundation model, offering high adaptability but incurring heavy computational costs and risks of overfitting or catastrophic forgetting. Adapter tuning inserts lightweight trainable modules into the model, reducing resource demands and preserving stability while supporting cross-task reuse. Prompt and instruction tuning shift optimization from parameters to inputs, enabling black-box or white-box adaptation with lower costs but potentially limited robustness. Database augmentation complements these by integrating external knowledge sources, improving accuracy in real-world, domain-specific tasks without modifying internal weights. Together, these methods balance efficiency, flexibility, and applicability in different LFM scenarios."
+      }
+    ]
+  },
+  {
+    "user_id": "cca455c2-04e0-4068-b3b7-418cec30cb08",
+    "timestamp": "2025-08-26T20:14:10.077901",
+    "params": {
+      "top_k": 5,
+      "use_mmr": false,
+      "search_type": "similarity",
+      "score_threshold": 0.0,
+      "use_reranker": true,
+      "reranker_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "reranker_top_n": 1,
+      "use_sub_queries": false,
+      "sub_queries_value": null,
+      "selected_files": null,
+      "rag_qa_model": "llama3.1:8b",
+      "rag_eval_model": "llama3-70b-8192",
+      "rag_temperature": 0.0,
+      "query": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?"
+    },
+    "scores": {
+      "context_precision": 0.9999999999,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.9172838357459437
+    },
+    "eval_df": [
+      {
+        "user_input": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?",
+        "response": "Based on the provided context [1], I'll answer your question.\n\nIn the Learn From Model (LFM) paradigm, there are two main categories of model tuning:\n\n1. **Model adaptation**: This involves fine-tuning a pre-trained model to adapt it to a new task or domain with minimal retraining from scratch. Model adaptation is computationally efficient and has a lower risk of overfitting compared to retraining from scratch (Kaynak, article-4.pdf).\n2. **Model transfer**: This involves transferring knowledge from one model to another by adapting the parameters of the source model to fit the target task or domain. Model transfer is also computationally efficient but may require more adaptation than model adaptation.\n\nIn terms of practical applications:\n\n* Model adaptation is suitable for tasks where there is a small amount of new data available and the goal is to adapt an existing model to a related task (Kaynak, article-4.pdf).\n* Model transfer is suitable for tasks where there is no new data available or when the goal is to leverage knowledge from one domain to another (Kaynak, article-4.pdf).\n\nIn terms of computational cost:\n\n* Model adaptation and model transfer are both computationally efficient compared to retraining a model from scratch (Kaynak, article-4.pdf).\n* However, model transfer may require more iterations or epochs to adapt the source model's parameters to fit the target task or domain.\n\nIn terms of overfitting risk:\n\n* Model adaptation has a lower risk of overfitting compared to retraining from scratch since it builds upon an existing pre-trained model (Kaynak, article-4.pdf).\n* Model transfer also has a relatively low risk of overfitting since it adapts the source model's parameters to fit the target task or domain.\n\nReferences:\n[1] Kaynak: article-4.pdf",
+        "retrieved_contexts": [
+          "As one of the paradigms of LFM, the main goal of model\ntuning is to design the parameters of the FM for migration to\ndownstream tasks. Compared with retraining model based on data"
+        ],
+        "reference": "Model tuning in the LFM paradigm can be divided into weight tuning (full fine-tuning), adapter tuning, prompt tuning, instruction tuning, and database augmentation. Fine-tuning adjusts all parameters of a foundation model, offering high adaptability but incurring heavy computational costs and risks of overfitting or catastrophic forgetting. Adapter tuning inserts lightweight trainable modules into the model, reducing resource demands and preserving stability while supporting cross-task reuse. Prompt and instruction tuning shift optimization from parameters to inputs, enabling black-box or white-box adaptation with lower costs but potentially limited robustness. Database augmentation complements these by integrating external knowledge sources, improving accuracy in real-world, domain-specific tasks without modifying internal weights. Together, these methods balance efficiency, flexibility, and applicability in different LFM scenarios."
+      }
+    ]
+  },
+  {
+    "user_id": "cca455c2-04e0-4068-b3b7-418cec30cb08",
+    "timestamp": "2025-08-26T20:15:01.534822",
+    "params": {
+      "top_k": 5,
+      "use_mmr": false,
+      "search_type": "similarity",
+      "score_threshold": 0.0,
+      "use_reranker": true,
+      "reranker_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "reranker_top_n": 1,
+      "use_sub_queries": true,
+      "sub_queries_value": 2,
+      "selected_files": null,
+      "rag_qa_model": "llama3.1:8b",
+      "rag_eval_model": "Meta-Llama-3.3-70B-Instruct",
+      "rag_temperature": 0.0,
+      "query": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?"
+    },
+    "scores": {
+      "context_precision": 0.0,
+      "faithfulness": 0.0,
+      "answer_relevancy": 0.8379312182317454
+    },
+    "eval_df": [
+      {
+        "user_input": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?",
+        "response": "Based on the provided context [1], I'll answer your question.\n\nIn the Learn From Model (LFM) paradigm, there are two main categories of model tuning:\n\n1. **Model adaptation**: This involves fine-tuning a pre-trained model to adapt it to a new task or domain with minimal retraining from scratch. The goal is to leverage the knowledge and features learned by the pre-trained model for downstream tasks.\n2. **Model transfer**: This involves transferring knowledge from one model to another, often using a smaller set of parameters or weights. Model transfer aims to reduce the computational cost and overfitting risk associated with retraining models from scratch.\n\nThese two categories differ in terms of:\n\n* **Computational cost**: Model adaptation is generally more computationally expensive than model transfer, as it requires fine-tuning the entire pre-trained model.\n* **Overfitting risk**: Model transfer reduces the overfitting risk by leveraging the knowledge and features learned by the pre-trained model, whereas model adaptation can still suffer from overfitting if not properly regularized.\n* **Practical applications**: Model adaptation is suitable for tasks that require fine-grained adjustments to the pre-trained model's parameters, such as language translation or image classification. Model transfer is more suitable for tasks where a smaller set of parameters or weights is sufficient, such as text summarization or sentiment analysis.\n\nReferences:\n\n[1] Article 4 (no specific page number mentioned)",
+        "retrieved_contexts": [
+          "As one of the paradigms of LFM, the main goal of model\ntuning is to design the parameters of the FM for migration to\ndownstream tasks. Compared with retraining model based on data"
+        ],
+        "reference": "Model tuning in the LFM paradigm can be divided into weight tuning (full fine-tuning), adapter tuning, prompt tuning, instruction tuning, and database augmentation. Fine-tuning adjusts all parameters of a foundation model, offering high adaptability but incurring heavy computational costs and risks of overfitting or catastrophic forgetting. Adapter tuning inserts lightweight trainable modules into the model, reducing resource demands and preserving stability while supporting cross-task reuse. Prompt and instruction tuning shift optimization from parameters to inputs, enabling black-box or white-box adaptation with lower costs but potentially limited robustness. Database augmentation complements these by integrating external knowledge sources, improving accuracy in real-world, domain-specific tasks without modifying internal weights. Together, these methods balance efficiency, flexibility, and applicability in different LFM scenarios."
+      }
+    ]
+  },
+  {
+    "user_id": "cca455c2-04e0-4068-b3b7-418cec30cb08",
+    "timestamp": "2025-08-26T20:16:03.763375",
+    "params": {
+      "top_k": 5,
+      "use_mmr": false,
+      "search_type": "similarity",
+      "score_threshold": 0.0,
+      "use_reranker": true,
+      "reranker_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "reranker_top_n": 3,
+      "use_sub_queries": false,
+      "sub_queries_value": null,
+      "selected_files": null,
+      "rag_qa_model": "llama3.1:8b",
+      "rag_eval_model": "llama3-70b-8192",
+      "rag_temperature": 0.0,
+      "query": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?"
+    },
+    "scores": {
+      "context_precision": 0.9999999999,
+      "faithfulness": 0.38461538461538464,
+      "answer_relevancy": 0.9129760768233431
+    },
+    "eval_df": [
+      {
+        "user_input": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?",
+        "response": "Based on the provided context, the main categories of model tuning in the Learn From Model (LFM) paradigm are:\n\n1. **Model Tuning**: This category involves designing the parameters of the FM for migration to downstream tasks, with a focus on optimizing performance and reducing overfitting risk [1].\n2. **Loss Function Design**: This direction focuses on developing new loss functions for model fine-tuning, which can help improve the robustness and generalizability of models [3].\n\nIn terms of computational cost, model tuning is likely to be more computationally expensive than other LFM techniques, as it requires iterative optimization of model parameters. However, this approach can lead to better performance on downstream tasks.\n\nThe overfitting risk in model tuning is a concern, but various regularization techniques and early stopping methods can help mitigate this issue [1].\n\nPractical applications of model tuning include:\n\n* Improving the performance of pre-trained models on specific downstream tasks\n* Reducing the need for extensive retraining from scratch\n* Enabling more efficient transfer learning across related tasks\n\nReferences:\n[1] Kaynak: article-4.pdf\n[3] Kaynak: article-4.pdf",
+        "retrieved_contexts": [
+          "As one of the paradigms of LFM, the main goal of model\ntuning is to design the parameters of the FM for migration to\ndownstream tasks. Compared with retraining model based on data",
+          "tasks. The study of LFM techniques can be broadly categorized into five major areas: model tuning, model distillation, model reuse,",
+          "In the future, we believe that the model tuning based on LFM\nparadigm can be studied in the following directions:\n• Loss function design New forms of model fine-tuning"
+        ],
+        "reference": "Model tuning in the LFM paradigm can be divided into weight tuning (full fine-tuning), adapter tuning, prompt tuning, instruction tuning, and database augmentation. Fine-tuning adjusts all parameters of a foundation model, offering high adaptability but incurring heavy computational costs and risks of overfitting or catastrophic forgetting. Adapter tuning inserts lightweight trainable modules into the model, reducing resource demands and preserving stability while supporting cross-task reuse. Prompt and instruction tuning shift optimization from parameters to inputs, enabling black-box or white-box adaptation with lower costs but potentially limited robustness. Database augmentation complements these by integrating external knowledge sources, improving accuracy in real-world, domain-specific tasks without modifying internal weights. Together, these methods balance efficiency, flexibility, and applicability in different LFM scenarios."
+      }
+    ]
+  },
+  {
+    "user_id": "cca455c2-04e0-4068-b3b7-418cec30cb08",
+    "timestamp": "2025-08-26T20:16:46.783529",
+    "params": {
+      "top_k": 5,
+      "use_mmr": false,
+      "search_type": "similarity",
+      "score_threshold": 0.0,
+      "use_reranker": true,
+      "reranker_model_name": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "reranker_top_n": 3,
+      "use_sub_queries": true,
+      "sub_queries_value": 2,
+      "selected_files": null,
+      "rag_qa_model": "llama3.1:8b",
+      "rag_eval_model": "Meta-Llama-3.3-70B-Instruct",
+      "rag_temperature": 0.0,
+      "query": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?"
+    },
+    "scores": {
+      "context_precision": 0.0,
+      "faithfulness": 0.35714285714285715,
+      "answer_relevancy": 0.9412327403724489
+    },
+    "eval_df": [
+      {
+        "user_input": "What are the main categories of model tuning in the Learn From Model (LFM) paradigm, and how do they differ in terms of computational cost, overfitting risk, and practical applications?",
+        "response": "Based on the provided context, the main categories of model tuning in the Learn From Model (LFM) paradigm are:\n\n1. **Model Tuning**: This category involves designing the parameters of the FM for migration to downstream tasks, with a focus on optimizing performance and reducing overfitting risk [1].\n2. **Loss Function Design**: This direction focuses on developing new loss functions for model fine-tuning, which can help improve the robustness and generalizability of models [3].\n\nIn terms of computational cost, model tuning is likely to be more computationally expensive than other LFM techniques, as it requires iterative optimization of model parameters. However, this approach can lead to better performance on downstream tasks.\n\nThe overfitting risk in model tuning is a concern, but various regularization techniques and early stopping strategies can help mitigate this issue [1].\n\nPractical applications of model tuning include:\n\n* Improving the performance of pre-trained models on specific downstream tasks\n* Reducing the need for extensive retraining from scratch\n* Enabling more efficient transfer learning across related tasks\n\nReferences:\n[1] Kaynak: article-4.pdf\n[3] Kaynak: article-4.pdf",
+        "retrieved_contexts": [
+          "As one of the paradigms of LFM, the main goal of model\ntuning is to design the parameters of the FM for migration to\ndownstream tasks. Compared with retraining model based on data",
+          "tasks. The study of LFM techniques can be broadly categorized into five major areas: model tuning, model distillation, model reuse,",
+          "In the future, we believe that the model tuning based on LFM\nparadigm can be studied in the following directions:\n• Loss function design New forms of model fine-tuning"
+        ],
+        "reference": "Model tuning in the LFM paradigm can be divided into weight tuning (full fine-tuning), adapter tuning, prompt tuning, instruction tuning, and database augmentation. Fine-tuning adjusts all parameters of a foundation model, offering high adaptability but incurring heavy computational costs and risks of overfitting or catastrophic forgetting. Adapter tuning inserts lightweight trainable modules into the model, reducing resource demands and preserving stability while supporting cross-task reuse. Prompt and instruction tuning shift optimization from parameters to inputs, enabling black-box or white-box adaptation with lower costs but potentially limited robustness. Database augmentation complements these by integrating external knowledge sources, improving accuracy in real-world, domain-specific tasks without modifying internal weights. Together, these methods balance efficiency, flexibility, and applicability in different LFM scenarios."
+      }
+    ]
+  }
+]

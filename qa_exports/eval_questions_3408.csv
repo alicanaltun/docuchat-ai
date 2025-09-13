@@ -1,0 +1,2 @@
+query,expected_answer,relevant_files
+"What are the authors of the paper ""Learning from models beyond fine-tuning""?","The authors of the paper are Hongling Zheng, Li Shen, Anke Tang, Yong Luo, Han Hu, Bo Du, and Yonggang Wen, with Dacheng Tao also contributing.",article-4.pdf

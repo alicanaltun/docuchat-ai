@@ -1,0 +1,2 @@
+query,expected_answer,relevant_files
+What is the goal of the current paper in the context of fine-tuning?,"The goal of this paper is to make fine-tuning more accessible to a broader audience, including people with little or no programming skills, and little interest in training models, as fine-tuning is more challenging than inference.",article-5.pdf
